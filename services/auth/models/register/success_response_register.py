@@ -1,7 +1,7 @@
-from pydantic import BaseModel, ConfigDict, EmailStr, model_validator
+from pydantic import BaseModel
 
 
-class SuccessResponse(BaseModel):
+class SuccessResponseRegister(BaseModel):
     detail: str
 
 

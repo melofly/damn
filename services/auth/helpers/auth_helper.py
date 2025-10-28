@@ -1,4 +1,4 @@
-from helpers.base_helper import BaseHelper
+from services.general.base_helper import BaseHelper
 
 class AuthHelpers(BaseHelper):
     ENDPOINT_PREFIX = '/auth'

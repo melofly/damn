@@ -1,6 +1,4 @@
-from main import response
-from utils.utils import ApiUtils
-from helpers.base_helper import BaseHelper
+from services.general.base_helper import BaseHelper
 
 
 class UserHelper(BaseHelper):
